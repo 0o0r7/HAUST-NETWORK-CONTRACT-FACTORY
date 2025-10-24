@@ -1,0 +1,23 @@
+{
+  "name": "haust-network-contract-factory",
+  "version": "1.0.0",
+  "description": "Smart Contract Factory for Haust Network",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy-factory.js --network haustTestnet",
+    "verify": "hardhat run scripts/verify-contract.js --network haustTestnet"
+  },
+  "keywords": ["haust", "blockchain", "smart-contracts", "defi", "web3"],
+  "author": "0o0r7",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.8.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
